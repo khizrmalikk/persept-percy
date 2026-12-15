@@ -10,14 +10,14 @@ Not agreed yet. Percy's proposal. Judged by the rule: a needle mover puts someth
 
 ### Outcomes for the three days
 1. First outbound goes to real prospects: 10 holiday home operators contacted. Chris and Cove Rotana are both waiting on others, so this is the only live route to a client this week. (Business)
-2. Landing page live, so outreach has somewhere to point. (Business)
+2. Fix or confirm the "Persept runs on Persept" numbers on both pages before outreach points prospects there. (Admin that unblocks outreach)
 3. GYST has a video out each day and one price everywhere. (GYST and brand)
 
 ### Wed 16
 - Publish the GYST video. Goal: GYST.
-- Landing page: get Claude Code to ship it live. Goal: Business.
+- Admin, 20 min: check the proof numbers on both pages, then edit or remove any without a log. Unblocks Thursday's outreach.
 - Percy drafts the first 5 operator messages once the July file arrives. Goal: Business.
-- Waiting on you: operator file and channel, GYST Terms fix (trial wording).
+- Waiting on you: operator file and channel, proof numbers (log or remove), GYST Terms fix (trial wording).
 - Waiting on others: Chris replies. Cove Rotana trip date.
 
 ### Thu 17
