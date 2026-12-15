@@ -1,4 +1,5 @@
 # Holiday home operators, first-pass list (2026-12-15)
+Fit: owner-led, about 10 to 60 homes, one or two admins, a PMS such as Hostaway (profile taken from Pied-a-Terre).
 Status: draft research by Percy from each company's own website, read on 2026-12-15. Not contacted. Fit target: owner-led, roughly 10 to 60 homes, like Pied-a-Terre. Facts below are what the site says. Anything marked "not found" was not on the page I read. Contact details and decision makers still need checking before any message.
 
 | # | Company | Size (their claim) | Person named on site | Tools seen | Source |
@@ -6,7 +7,7 @@ Status: draft research by Percy from each company's own website, read on 2026-12
 | 2 | Aurora Vacation Homes | 35+ homes since 2023, own housekeeping and maintenance | David Sipos (founder, managing director) | not found | auroramanagement.ae |
 | 3 | Monty Holiday Home | 50+ homes | not found | not found | montyholidayhome.com |
 | 4 | Luxury Space Vacation Homes | not found | Cesur Boz (founder) | not found | dubai-luxuryspace.com |
-| 5 | Medini Homes | not found (studios to 3-bed, many areas) | Hillal Medini (founder, ex-hotel manager) | Hostaway since Aug 2022, builds own tools on its API | hostaway.com/case-studies/medini-homes |
+| 5 | Medini Homes | not found (studios to 3-bed, many areas) | Hillal Medini (founder, ex-hotel manager) | Hostaway since Aug 2022, builds own tools on its API (third party source, unchecked: medini-homes.com not read) | hostaway.com/case-studies/medini-homes |
 | 6 | Chalet Holiday Homes | not found | not found | Hostaway (pricing) | chalethomes.ae |
 | 7 | VayK Vacation Homes | 100+ homes, Abu Dhabi from Dec 2026 | Daniel Bloss (founder) | not found | vayk.ae/about.html |
 | 8 | Gardenia Holiday Homes | not found | not found | not found | gardeniaholidays.com |
