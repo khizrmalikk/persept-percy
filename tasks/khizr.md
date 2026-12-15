@@ -2,7 +2,7 @@
 Format: - [ ] YYYY-MM-DD · task · goal it serves
 
 ## Needle movers
-- [ ] 2026-12-17 · check whether Chris has reviewed the services agreement, and put setup fee and price hold in writing · Grow the business
+- [ ] waiting on Chris · once Chris replies, confirm agreement review and put setup fee and price hold in writing · Grow the business
 - [ ] 2026-12-18 · check status of the holiday home landing page with Claude Code and get it live · Grow the business
 - [ ] 2026-12-18 · start Google verification for GYST Gmail access before the 100-user cap · Grow GYST
 - [ ] ongoing · GYST daily video, and track paying users towards 10 and how many connect Gmail · Grow GYST / personal brand
@@ -10,9 +10,9 @@ Format: - [ ] YYYY-MM-DD · task · goal it serves
 
 ## Waiting on you
 (Decisions. Not needle movers. Dates are Percy's suggestions.)
-- [ ] 2026-12-16 · record the Cove Rotana conversation outcome and decide whether hotels are worth pursuing · Grow the business
+- [ ] undated · Cove Rotana trip delayed, no date yet. Ask uncle for a new date, then reschedule the executive conversation · Grow the business
 - [ ] 2026-12-16 · align GYST Terms (7-day free trial) with the site (free plan, 3 applications, no card, 12.99 GBP/month), and check Stripe matches · Grow GYST
-- [ ] 2026-12-17 · decide whether to offer Chris a December build with payment deferred until live · Grow the business
+- [ ] waiting on Chris · decide whether to offer a December build with payment deferred until live, after Chris replies · Grow the business
 
 ## Admin
 - [x] 2026-12-15 · set up Percy phase 1
