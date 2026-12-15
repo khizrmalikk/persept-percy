@@ -1,7 +1,9 @@
 # Khizr's goals
 
-A needle mover is work that directly advances one of these goals: a client won, revenue earned, audience grown, a product shipped.
-Admin keeps things running but does not advance a goal. Needle movers come first. Admin gets batched.
+A needle mover is work that produces something outside the business that day: a prospect contacted, a proposal sent, content published, or a feature shipped. It must also serve one of these goals.
+A decision is not a needle mover. Decisions go under "Waiting on you".
+Internal fixes and set-up are Admin, unless they unblock one of those outcomes today.
+Needle movers come first. Admin gets batched.
 
 ## 1. Grow the business (Persept)
 - Win the first paying clients for the Persept AI set-up service, starting with holiday-home companies.
@@ -31,10 +33,6 @@ Ideas, not started
 - AI workforce for hotels, and a lead-qualification tool for Dubai property brokerages. Explored earlier, parked.
 
 Rule for Percy: new ventures go into brain/ideas.md first. Move one here only when Khizr says he is committing time to it.
-
-## 5. Personal (secondary to business)
-- Edit this list: surf properly, learn Arabic and Mandarin, horse riding, fight training, football skills.
-- Rule for Percy: business goals come first. Plan at most two personal slots a week unless Khizr asks for more.
 
 ## 5. Personal (secondary to business)
 - Edit this list: surf properly, learn Arabic and Mandarin, horse riding, fight training, football skills.
