@@ -3,7 +3,7 @@ Format: - [ ] YYYY-MM-DD · task · goal it serves
 
 ## Needle movers
 - [ ] waiting on Chris · once Chris replies, confirm agreement review and put setup fee and price hold in writing · Grow the business
-- [ ] 2026-12-18 · check status of the holiday home landing page with Claude Code and get it live · Grow the business
+- [x] 2026-12-15 · holiday home landing page is live at persept.ai/holiday-homes (Khizr shared it) · Grow the business
 - [ ] 2026-12-18 · start Google verification for GYST Gmail access before the 100-user cap · Grow GYST
 - [ ] ongoing · GYST daily video, and track paying users towards 10 and how many connect Gmail · Grow GYST / personal brand
 - [ ] 2026-12-19 · finish the Whole 9 Yards design canvas, then hand to Claude Code · Other ventures
