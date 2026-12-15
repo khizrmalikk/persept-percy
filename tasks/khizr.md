@@ -11,7 +11,7 @@ Format: - [ ] YYYY-MM-DD · task · goal it serves
 ## Waiting on you
 (Decisions. Not needle movers. Dates are Percy's suggestions.)
 - [ ] 2026-12-16 · record the Cove Rotana conversation outcome and decide whether hotels are worth pursuing · Grow the business
-- [ ] 2026-12-16 · confirm the live GYST price and align site, Stripe and copy · Grow GYST
+- [ ] 2026-12-16 · align GYST Terms (7-day free trial) with the site (free plan, 3 applications, no card, 12.99 GBP/month), and check Stripe matches · Grow GYST
 - [ ] 2026-12-17 · decide whether to offer Chris a December build with payment deferred until live · Grow the business
 
 ## Admin

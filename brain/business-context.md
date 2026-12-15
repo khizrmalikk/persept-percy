@@ -59,3 +59,10 @@ He builds instead of selling. The plan is written to counter this. Flag it when 
 - Plain, concise. Third-party copy: correct grammar, normal capitalisation, no em dashes.
 - Planning and documents in Claude chat. Code by Claude Code from short briefs. Visuals in Claude Design first.
 - Agents draft. Khizr sends, publishes, pays, merges.
+
+## Updates 2026-12-15 (later)
+- Targets set by Khizr: at least AED 20,000/month by June 2027 (3 clients at 8,000, 5 at 4,000 or 8 at 2,500); at least 1,000 GYST users by June 2027. Both in goals.md.
+- Checked startgyst.com via search snippets (direct fetch was blocked). Live site shows 12.99 GBP/month, about AED 64.99. Free plan: track 3 applications and try the CV builder, no card. Terms (30 Jul 2026) say a 7-day free trial. These do not match.
+- Site carries an outcome claim ("applied Sunday night, interview reply by Monday") and an Imperial student testimonial. Conflicts with the rule to describe what GYST does and not what it causes. Not yet raised with Khizr as a decision.
+- Pied-a-Terre deck dated 18 Nov 2026 saved in docs/. It differs from the 26 Nov scope: 17 units (brief says 16), jobs were maintenance router, restock runner, landlord hunter, social marketing. Pricing in the deck: setup AED 4,500, operations AED 2,000/month for up to 20 units (AED 100 per unit after), optional growth AED 1,000/month, 3-month minimum. The brief's 26 Nov offer was AED 6,000 setup and AED 2,500/month. Treat the deck as superseded until Khizr says so.
+- The "current Persept pitch deck" has not arrived yet, unless this was it.
