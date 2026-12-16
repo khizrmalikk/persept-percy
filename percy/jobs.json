@@ -1,0 +1,53 @@
+[
+  {
+    "deliver": "telegram",
+    "enabled": true,
+    "model": "claude-sonnet-5-5",
+    "name": "morning-brief",
+    "provider": "anthropic",
+    "schedule": {
+      "display": "0 8 * * *",
+      "expr": "0 8 * * *",
+      "kind": "cron"
+    },
+    "schedule_display": "0 8 * * *",
+    "skills": [
+      "morning-brief"
+    ],
+    "state": "scheduled"
+  },
+  {
+    "deliver": "telegram",
+    "enabled": true,
+    "model": "claude-sonnet-5-5",
+    "name": "end-of-day",
+    "provider": "anthropic",
+    "schedule": {
+      "display": "0 19 * * *",
+      "expr": "0 19 * * *",
+      "kind": "cron"
+    },
+    "schedule_display": "0 19 * * *",
+    "skills": [
+      "end-of-day"
+    ],
+    "state": "scheduled"
+  },
+  {
+    "deliver": "telegram",
+    "enabled": true,
+    "model": "claude-sonnet-5-5",
+    "name": "week-plan",
+    "provider": "anthropic",
+    "schedule": {
+      "display": "0 18 * * 0",
+      "expr": "0 18 * * 0",
+      "kind": "cron"
+    },
+    "schedule_display": "0 18 * * 0",
+    "skills": [
+      "week-plan"
+    ],
+    "state": "scheduled"
+  }
+]
