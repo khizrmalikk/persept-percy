@@ -49,5 +49,21 @@
       "week-plan"
     ],
     "state": "scheduled"
+  },
+  {
+    "deliver": "telegram",
+    "enabled": true,
+    "model": null,
+    "name": "remind-gyst-pricing-page",
+    "provider": null,
+    "schedule": {
+      "display": "once at 2026-12-17 09:00",
+      "kind": "once",
+      "run_at": "2026-12-17T09:00:00+04:00"
+    },
+    "schedule_display": "once at 2026-12-17 09:00",
+    "skills": [],
+    "state": "scheduled",
+    "timezone": "Asia/Dubai"
   }
 ]

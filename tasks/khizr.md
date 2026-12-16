@@ -6,6 +6,7 @@ Three sections only: Needle movers, Waiting on you, Admin. Dates Percy picked ar
 Work that puts something outside the business that day.
 - [ ] 2026-12-17 · send the first two operator emails (Cosmica, Aurora). Drafts ready in outreach/emails-cosmica-aurora-2026-12-15.md. Needs DKIM passing first · Grow the business
 - [ ] 2026-12-17 · send the next batch of operator emails once Percy has drafts and contact addresses · Grow the business
+- [ ] 2026-12-17 · check the GYST pricing page on startgyst.com (reminder set for 09:00) · Grow GYST
 - [ ] ongoing · GYST content published, and track paying users towards the target and how many connect Gmail · Grow GYST / personal brand
 
 ## Waiting on you
