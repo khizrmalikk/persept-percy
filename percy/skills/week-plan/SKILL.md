@@ -14,8 +14,8 @@ All paths are under /opt/data/workspace.
    - Admin with a long lead time (for example warming a sending domain) goes early in the admin batch.
    - Personal goals: 2 slots at most.
    - Anything from ideas.md worth acting on this week, 1 at most.
-4. Write the proposal to tasks/week.md with the heading "Proposed".
-5. Send it to Khizr in 250 words at most and ask him to confirm or change it.
-6. When he confirms, change the heading to "Agreed" and add the needle movers to tasks/khizr.md with their dates and goals. File each by the same test: outside-outcome work under Needle movers, decisions under "Waiting on you", the rest under Admin. Re-sort any older tasks that fail the test.
-7. Due dates and day assignments you propose are suggestions. Say so, and do not present them as agreed. When Khizr changes a fact (a delay, a reply, a user count), revise the Proposed plan in tasks/week.md and the affected tasks the same turn, and name what moved.
+4. Write the proposal, 250 words at most, as one text. Save that exact text to tasks/week.md under the heading "Proposed", character for character as you will send it: no extra sections, notes or wrapper. Overwrite the file's previous plan.
+5. Send that same text to Khizr and ask him to confirm or change it. If you change a word after saving, save again so the file and the message match.
+6. When he confirms, change only the heading to "Agreed" (the body stays exactly as sent) and add the needle movers to tasks/khizr.md with their dates and goals. File each by the same test: outside-outcome work under Needle movers, decisions under "Waiting on you", the rest under Admin. Re-sort any older tasks that fail the test.
+7. Due dates and day assignments you propose are suggestions. Say so, and do not present them as agreed. When Khizr changes a fact (a delay, a reply, a user count), revise the Proposed plan in tasks/week.md and the affected tasks the same turn, send him the revised text, and name what moved. tasks/week.md always holds the text of the latest version you sent him.
 8. Judge the past week only from the diary and task files. If they hold no data for a goal (for example GYST users or posts), say "unknown" rather than guessing, and ask for the number.
