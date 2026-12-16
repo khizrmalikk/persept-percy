@@ -10,3 +10,6 @@
 - After the morning brief is sent, Percy saves the same text to briefs/YYYY-MM-DD.md.
 - Never put secrets in this folder. Never push to any repo except persept-percy.
 - Commit after every piece of finished work with a one-line message.
+
+## Commits
+Do not run git commit or git push in this workspace. A sync job commits and pushes everything automatically. This replaces any earlier line about committing.
