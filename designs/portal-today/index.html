@@ -1,270 +1,367 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Today | Persept</title>
+<title>Today · Persept</title>
 <style>
 :root{
-  --bg:#f6f5f2; --surface:#fff; --ink:#1d2330; --muted:#566074; --line:#dcdad3;
-  --accent:#2457c5; --accent-ink:#fff; --accent-soft:#e7eefb;
-  --biz-bg:#f3ead6; --biz-ink:#6b4d10;
-  --gyst-bg:#dff0e6; --gyst-ink:#1f5b3a;
-  --pers-bg:#ece4f3; --pers-ink:#5a3b78;
-  --draft-bg:#e7eefb; --draft-ink:#1c4296;
-  --prep-bg:#efede7; --prep-ink:#4a4f5c;
-  --shadow:0 1px 2px rgba(20,25,40,.06);
-}
-@media (prefers-color-scheme:dark){
-  :root{
-    --bg:#13161d; --surface:#1c212b; --ink:#eceef3; --muted:#a3abbb; --line:#323948;
-    --accent:#7aa2f7; --accent-ink:#0d1220; --accent-soft:#222c45;
-    --biz-bg:#3a3017; --biz-ink:#ecd49a;
-    --gyst-bg:#1c3a2b; --gyst-ink:#a8dcc0;
-    --pers-bg:#33284a; --pers-ink:#d2bff0;
-    --draft-bg:#222c45; --draft-ink:#b4ccfb;
-    --prep-bg:#272d39; --prep-ink:#c0c6d4;
-    --shadow:none;
-  }
+  --page:#f7f2ea;--alt:#efe8dc;--well:#e7ddcc;
+  --ink:#17140f;--ink2:#5c554a;--muted:#948b7c;
+  --clay:#cf5a34;--clay-text:#8f3a1f;
+  --gyst:#fdc91b;--gyst-text:#8a6400;
+  --hair:rgba(23,20,15,.13);--strong:rgba(23,20,15,.28);
+  --sans:"Neue Haas Grotesk Display","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --mono:"Geist Mono",ui-monospace,"SF Mono",monospace;
+  --ease:cubic-bezier(.22,1,.36,1);
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.top{background:var(--surface);border-bottom:1px solid var(--line)}
-.bar{max-width:1180px;margin:0 auto;padding:12px 16px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.brand{font-weight:700;font-size:1.25rem;letter-spacing:.01em}
-.date{color:var(--muted)}
-nav{max-width:1180px;margin:0 auto;padding:0 8px;display:flex;overflow-x:auto}
-nav a{min-height:44px;display:flex;align-items:center;padding:0 16px;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;font-weight:600}
-nav a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accent)}
-main{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
-h1{font-size:1.6rem;line-height:1.2;margin:0 0 4px}
-.lede{margin:0 0 20px;color:var(--muted)}
-h2{font-size:1.05rem;margin:0 0 12px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
-h2 small{font-weight:500;color:var(--muted);font-size:.9rem}
-section{margin-bottom:28px}
-.grid{display:block}
-@media (min-width:1100px){
-  .grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:32px;align-items:start}
-  main{padding-top:28px}
+html{background:var(--page)}
+body{margin:0;background:var(--page);color:var(--ink);font:1rem/1.5 var(--sans);-webkit-text-size-adjust:100%}
+h1,h2,h3{font-weight:500;letter-spacing:-.01em;line-height:1.15;margin:0}
+p{margin:0}
+.mono,.label{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);line-height:1.4}
+.wrap{max-width:1344px;margin:0 auto;padding:0 20px}
+@media(min-width:700px){.wrap{padding:0 32px}}
+@media(min-width:1100px){.wrap{padding:0 48px}}
+
+/* top bar */
+header{border-bottom:1px solid var(--hair)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;flex-wrap:wrap;padding:8px 0}
+.mark{font-size:1.35rem;font-weight:500;letter-spacing:-.01em}
+.date{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+nav{display:flex;gap:4px;overflow-x:auto;padding-bottom:6px}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;color:var(--ink2);text-decoration:none;cursor:default;white-space:nowrap}
+nav a[aria-current]{background:var(--ink);color:var(--page)}
+@media(min-width:700px){.bar{flex-wrap:nowrap}nav{padding:0}}
+
+/* intro with dot grid */
+.hero{position:relative;padding:32px 0 8px}
+.hero::before{content:"";position:absolute;inset:0 -20px;pointer-events:none;
+  background-image:radial-gradient(rgba(23,20,15,.22) 1px,transparent 1.5px);background-size:18px 18px;
+  -webkit-mask-image:radial-gradient(ellipse 60% 100% at 18% 30%,#000,transparent 75%);mask-image:radial-gradient(ellipse 60% 100% at 18% 30%,#000,transparent 75%)}
+.hero>*{position:relative}
+.hero h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.05;margin:6px 0 10px}
+.hero p{color:var(--ink2);max-width:46ch}
+
+/* layout */
+.grid{display:grid;gap:36px;padding:24px 0 48px}
+@media(min-width:1100px){.grid{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:56px}}
+.col{display:grid;gap:36px;align-content:start}
+section{min-width:0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:1px solid var(--hair);padding-top:14px;margin-bottom:14px;flex-wrap:wrap}
+.sec-head h2{font-size:1.25rem}
+
+/* chips and buttons */
+.chip{display:inline-flex;align-items:center;min-height:28px;padding:2px 12px;border-radius:999px;background:var(--well);color:var(--ink2);font-size:.72rem;letter-spacing:.02em}
+.chip.gyst{background:var(--gyst);color:var(--ink)}
+.chip.biz{background:var(--clay);color:var(--ink)}
+.chip.personal{background:var(--well);color:var(--ink2)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--clay);flex:none}
+.btn{font:inherit;min-height:44px;padding:0 22px;border-radius:999px;cursor:pointer;border:1px solid transparent;transition:background-color 220ms var(--ease),color 220ms var(--ease),transform 220ms var(--ease)}
+.btn.primary{background:var(--ink);color:var(--page)}
+.btn.primary:hover{background:var(--clay)}
+.btn.secondary{background:transparent;color:var(--ink);border-color:var(--strong)}
+.btn.secondary:hover{background:var(--alt)}
+.btn:focus-visible,summary:focus-visible,input:focus-visible,nav a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+/* cards */
+.card{background:var(--page);border:1px solid rgba(23,20,15,.07);border-radius:16px;box-shadow:0 10px 26px -16px rgba(23,20,15,.28);padding:20px;transition:transform 280ms var(--ease),box-shadow 280ms var(--ease)}
+.card:hover{transform:translateY(-4px)}
+.focal{border-radius:24px;padding:24px;border-top:6px solid var(--gyst);position:relative;overflow:hidden}
+@media(min-width:700px){.focal{padding:32px}}
+.focal.done{border-top-color:var(--ink2)}
+.focal .meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.focal h3{font-size:clamp(1.6rem,4.5vw,2.3rem);line-height:1.1;margin-bottom:6px;transition:color 220ms var(--ease)}
+.focal.done h3{text-decoration:line-through;text-decoration-thickness:1px;color:var(--ink2)}
+.outcome{display:grid;gap:2px;margin:16px 0;padding:14px 16px;background:var(--alt);border-radius:10px}
+.outcome strong{font-weight:500;font-size:1.1rem}
+.track{border-top:1px solid var(--hair);padding-top:14px;margin-top:6px;color:var(--ink2)}
+.track b{color:var(--ink);font-weight:500}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;align-items:center}
+.slots{display:flex;gap:6px;align-items:center}
+.slots i{width:22px;height:6px;border-radius:999px;background:var(--well)}
+.slots i.on{background:var(--gyst)}
+
+/* suggestion: dashed, alt surface, different from agreed work */
+.suggest{background:var(--alt);border:1.5px dashed var(--strong);box-shadow:none;border-radius:16px}
+.suggest .tag{display:inline-flex;align-items:center;gap:8px;color:var(--clay-text)}
+.suggest h3{font-size:1.3rem;margin:10px 0 8px}
+.suggest .facts{display:grid;gap:6px;color:var(--ink2);margin:10px 0}
+.suggest .facts code{font-family:var(--mono);font-size:.85rem;background:var(--well);padding:1px 6px;border-radius:6px;overflow-wrap:anywhere}
+.status{min-height:1.5em;color:var(--ink2);margin-top:12px}
+.suggest.accepted{border-style:solid;border-color:var(--clay)}
+.suggest.snoozed{opacity:.6}
+
+/* waiting on you */
+.list{list-style:none;margin:0;padding:0}
+.list li{display:grid;gap:4px;padding:14px 0;border-top:1px solid var(--hair)}
+.list li:first-child{border-top:0}
+.wy li{grid-template-columns:auto 1fr;column-gap:12px;align-items:start}
+.wy .dot{margin-top:.55rem}
+.due{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--clay-text)}
+.goal{font-size:.9rem;color:var(--ink2)}
+.wy .goal.gyst{color:var(--gyst-text)}
+
+/* admin */
+details.admin{border:1px solid var(--hair);border-radius:16px;background:var(--page)}
+details.admin summary{list-style:none;cursor:pointer;min-height:44px;padding:16px 20px;display:grid;gap:6px}
+details.admin summary::-webkit-details-marker{display:none}
+.sum-top{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.sum-top h2{font-size:1.1rem}
+.caret{display:inline-block;transition:transform 220ms var(--ease);margin-left:6px}
+details[open] .caret{transform:rotate(90deg)}
+.admin-body{padding:0 20px 18px}
+.task{display:grid;grid-template-columns:44px 1fr;align-items:start;border-top:1px solid var(--hair)}
+.task label{display:contents;cursor:pointer}
+.task input{appearance:none;-webkit-appearance:none;width:22px;height:22px;margin:11px 11px 0 11px;border:1.5px solid var(--strong);border-radius:6px;background:var(--page);cursor:pointer;position:relative;transition:background-color 180ms var(--ease)}
+.task input:checked{background:var(--ink);border-color:var(--ink)}
+.task input:checked::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid var(--page);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.task .txt{padding:10px 0;display:grid;gap:4px}
+.task .name{font-weight:500}
+.task input:checked ~ .txt .name{text-decoration:line-through;color:var(--ink2)}
+.task .txt p{font-size:.95rem;color:var(--ink2)}
+.rest{border-top:1px solid var(--hair);padding-top:12px;color:var(--ink2);font-size:.95rem}
+
+/* week */
+.proposal{border:1.5px dashed var(--strong);border-radius:16px;background:var(--alt);padding:16px}
+.proposal .label{color:var(--clay-text);display:block;margin-bottom:10px}
+.days{display:grid;gap:0}
+.day{display:grid;grid-template-columns:64px 1fr;gap:10px;padding:12px 0;border-top:1px solid var(--hair)}
+.day:first-child{border-top:0}
+.day .mono{color:var(--ink2);padding-top:3px}
+.day ul{margin:0;padding:0 0 0 1.1em;display:grid;gap:4px;font-size:.95rem}
+.day.now .mono{color:var(--clay-text)}
+.outs{margin:14px 0 0;padding:14px 0 0 1.3em;border-top:1px solid var(--hair);display:grid;gap:6px;font-size:.95rem;color:var(--ink2)}
+.outs-h{margin-top:14px}
+
+/* waiting on others */
+.wo{opacity:.92}
+.wo h2{font-size:1rem;color:var(--ink2)}
+.wo li{font-size:.95rem;color:var(--ink2)}
+.wo b{font-weight:500;color:var(--ink)}
+
+/* goals */
+.goals{display:flex;gap:8px;flex-wrap:wrap}
+.goals .chip{min-height:32px;font-size:.8rem}
+.note{color:var(--ink2);font-size:.95rem;margin-top:10px}
+
+footer{border-top:1px solid var(--hair);padding:18px 0 32px;color:var(--ink2)}
+footer .mono{color:var(--muted)}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
+  .card:hover{transform:none}
 }
-.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow);margin-bottom:14px}
-.mover{border-left:6px solid var(--accent)}
-.mover h3{font-size:1.35rem;line-height:1.25;margin:10px 0 12px}
-.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.tag{display:inline-block;padding:3px 10px;border-radius:999px;font-size:.85rem;font-weight:600}
-.t-biz{background:var(--biz-bg);color:var(--biz-ink)}
-.t-gyst{background:var(--gyst-bg);color:var(--gyst-ink)}
-.t-pers{background:var(--pers-bg);color:var(--pers-ink)}
-.s-draft{background:var(--draft-bg);color:var(--draft-ink)}
-.s-prep{background:var(--prep-bg);color:var(--prep-ink)}
-dl{margin:0 0 14px;display:grid;gap:8px}
-dt{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-dd{margin:0}
-.done{display:flex;align-items:center;gap:12px;min-height:44px;padding:6px 12px;border:1px solid var(--line);border-radius:10px;cursor:pointer;font-weight:600;width:100%}
-.done input{width:24px;height:24px;accent-color:var(--accent);flex:none}
-@media (min-width:600px){.done{width:auto;display:inline-flex}}
-.mover.is-done{opacity:.75;border-left-color:var(--gyst-ink)}
-.mover.is-done h3{text-decoration:line-through}
-.sugg{border:2px dashed var(--muted);background:transparent;box-shadow:none}
-.label{font-size:.85rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin:0 0 6px}
-.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
-button{font:inherit;min-height:44px;min-width:44px;padding:0 20px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font-weight:600}
-button.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
-.state{margin:12px 0 0;font-weight:600;display:none}
-.sugg.accepted .state,.sugg.snoozed .state{display:block}
-.sugg.accepted{border-style:solid;border-color:var(--accent)}
-.sugg.snoozed{opacity:.65}
-.sugg.accepted .btns,.sugg.snoozed .btns{display:none}
-ul.plain{list-style:none;margin:0;padding:0}
-ul.plain li{padding:10px 0;border-top:1px solid var(--line)}
-ul.plain li:first-child{border-top:0;padding-top:0}
-.ask{display:flex;gap:10px}
-.ask::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-top:.55em}
-details summary{min-height:44px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;cursor:pointer;font-weight:700;list-style:none}
-details summary::-webkit-details-marker{display:none}
-details summary::after{content:"Show";color:var(--accent);font-weight:600}
-details[open] summary::after{content:"Hide"}
-.timer{display:inline-block;background:var(--accent-soft);color:var(--accent);padding:2px 10px;border-radius:999px;font-size:.85rem;font-weight:700}
-.checks li{display:flex;gap:12px;align-items:flex-start;min-height:44px;padding:10px 0}
-.checks input{width:22px;height:22px;margin-top:2px;accent-color:var(--accent);flex:none}
-.checks label{cursor:pointer}
-.checks .why{display:block;color:var(--muted);font-size:.92rem}
-.more{margin:8px 0 0;color:var(--muted);font-size:.92rem}
-.day{padding:12px 0;border-top:1px solid var(--line)}
-.day:first-of-type{border-top:0;padding-top:0}
-.day h3{font-size:1rem;margin:0 0 6px}
-.day ul{margin:0;padding-left:20px}
-.day li{margin-bottom:4px}
-.quiet{background:transparent;box-shadow:none;border-style:solid;color:var(--muted)}
-.quiet h2{color:var(--muted)}
-.quiet p{margin:0 0 8px}
-.small{font-size:.95rem}
-.outcomes{margin:14px 0 0;padding-left:20px}
-.outcomes li{margin-bottom:6px}
-.goals{display:flex;flex-wrap:wrap;gap:8px}
-footer{max-width:1180px;margin:0 auto;padding:16px 16px 32px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
-<header class="top">
-  <div class="bar">
-    <span class="brand">Persept</span>
-    <span class="date">Wed 16 Dec 2026</span>
+<header>
+  <div class="wrap">
+    <div class="bar">
+      <span class="mark">Persept</span>
+      <span class="date">Wednesday 16 December 2026</span>
+    </div>
+    <nav aria-label="Main">
+      <a href="#" aria-current="page" onclick="return false">Today</a>
+      <a href="#" onclick="return false">Week</a>
+      <a href="#" onclick="return false">Tasks</a>
+      <a href="#" onclick="return false">Brain</a>
+    </nav>
   </div>
-  <nav aria-label="Portal">
-    <a href="#" aria-current="page" onclick="return false">Today</a>
-    <a href="#" onclick="return false">Week</a>
-    <a href="#" onclick="return false">Tasks</a>
-    <a href="#" onclick="return false">Brain</a>
-  </nav>
 </header>
 
-<main>
-  <h1>Today</h1>
-  <p class="lede">Wednesday 16 December 2026. One needle mover, then a short admin block.</p>
+<main class="wrap">
+  <div class="hero">
+    <p class="label">Refreshed from the task list, 16 Dec</p>
+    <h1>Today</h1>
+    <p>One thing goes outside the business first. Admin is one short batch. Percy drafts. Only you send or publish.</p>
+  </div>
 
   <div class="grid">
-    <div class="col-main">
-
+    <div class="col">
       <section aria-labelledby="nm">
-        <h2 id="nm">Needle movers <small>Max 3 a day</small></h2>
-
-        <article class="card mover" id="m1">
-          <div class="row">
-            <span class="tag t-gyst">GYST and brand</span>
-            <span class="tag s-draft">You publish it</span>
+        <div class="sec-head">
+          <h2 id="nm">Needle movers</h2>
+          <span class="slots" role="img" aria-label="1 of a maximum of 3 needle movers today"><i class="on"></i><i></i><i></i></span>
+        </div>
+        <article class="card focal" id="nm1">
+          <div class="meta">
+            <span class="chip gyst">Grow GYST and the personal brand</span>
+            <span class="label">Ongoing task</span>
           </div>
-          <h3>Publish the GYST video</h3>
-          <dl>
-            <div><dt>Outcome outside the business</dt><dd>Video live.</dd></div>
-            <div><dt>First step</dt><dd>Post the one you already have.</dd></div>
-          </dl>
-          <label class="done"><input type="checkbox" id="m1-check"> Mark done</label>
+          <h3>GYST content published</h3>
+          <div class="outcome">
+            <span class="label">Outside outcome</span>
+            <strong>Content live</strong>
+          </div>
+          <p class="track">Also track paying users towards the target and how many connect Gmail. <b>Currently 2 recurring paying users at 12.99 GBP a month.</b></p>
+          <div class="actions">
+            <button class="btn primary" id="doneBtn" type="button" aria-pressed="false">Mark done</button>
+            <span class="status" id="doneStatus" role="status" style="margin:0"></span>
+          </div>
         </article>
+      </section>
 
-        <article class="card sugg" id="s1">
-          <p class="label">Percy's suggestion, not agreed</p>
-          <div class="row">
-            <span class="tag t-biz">Business</span>
-            <span class="tag s-prep">Percy to prepare</span>
+      <section aria-labelledby="sg">
+        <div class="sec-head">
+          <h2 id="sg">Suggested</h2>
+          <span class="label">Not agreed</span>
+        </div>
+        <article class="card suggest" id="sug">
+          <span class="tag label" style="color:var(--clay-text)"><span class="dot"></span>Percy's suggestion, not agreed</span>
+          <h3>Send the first two operator emails, to Cosmica and Aurora</h3>
+          <div class="facts">
+            <span><span class="chip biz">Grow the business</span></span>
+            <p>Drafts are ready in <code>outreach/emails-cosmica-aurora-2026-12-15.md</code>.</p>
+            <p>The task list dates it Thu 17 Dec.</p>
+            <p>It needs DKIM passing first and the two contact addresses.</p>
+            <p>Only Khizr sends.</p>
           </div>
-          <h3 style="font-size:1.15rem;margin:10px 0 8px">Send 2 holiday-home operators a first message today</h3>
-          <p style="margin:0 0 6px">From the 8 in outreach/holiday-home-operators-2026-12-15.md.</p>
-          <p style="margin:0" class="small">Percy drafts once you pick the channel. You send it.</p>
-          <div class="btns">
-            <button type="button" class="primary" data-act="accepted">Accept</button>
-            <button type="button" data-act="snoozed">Not now</button>
+          <div class="actions">
+            <button class="btn primary" id="accBtn" type="button">Accept</button>
+            <button class="btn secondary" id="nowBtn" type="button">Not now</button>
           </div>
-          <p class="state" role="status"></p>
+          <p class="status" id="sugStatus" role="status"></p>
         </article>
       </section>
 
       <section aria-labelledby="wy">
-        <h2 id="wy">Waiting on you <small>Decisions and approvals</small></h2>
-        <div class="card">
-          <ul class="plain">
-            <li class="ask">Which channel to send operator messages on.</li>
-            <li class="ask">GYST Terms say a 7-day trial, but the site says a free plan. Align them and check Stripe.</li>
-          </ul>
+        <div class="sec-head">
+          <h2 id="wy">Waiting on you</h2>
+          <span class="label">Decisions, most urgent first</span>
         </div>
+        <ul class="list wy">
+          <li><span class="dot"></span><div>
+            <span class="due">Due today</span>
+            <p>Decide whether the "37 interviews / 5 users" stat and the testimonial on startgyst.com stay as written.</p>
+            <p class="goal gyst">Grow GYST</p></div></li>
+          <li><span class="dot"></span><div>
+            <span class="due">Due Thu 17</span>
+            <p>Confirm whether the "Persept runs on Persept" numbers on persept.ai have a log, or edit them out.</p>
+            <p class="goal">Grow the business</p></div></li>
+          <li><span class="dot"></span><div>
+            <span class="due">Due Thu 17</span>
+            <p>Set the GYST ad budget cap and a stop rule.</p>
+            <p class="goal gyst">Grow GYST</p></div></li>
+          <li><span class="dot"></span><div>
+            <p>Which channel to send the operator messages on.</p></div></li>
+          <li><span class="dot"></span><div>
+            <span class="due">Needed from Khizr</span>
+            <p>The operator research file and openers from July (not in the workspace).</p></div></li>
+        </ul>
       </section>
     </div>
 
-    <aside class="col-side">
-
+    <div class="col">
       <section aria-labelledby="ad">
-        <div class="card">
-          <details>
-            <summary id="ad">
-              <span>Admin: 9 open, 3 most urgent</span>
-              <span class="timer">One 30 minute batch</span>
-            </summary>
-            <ul class="plain checks">
-              <li><input type="checkbox" id="a1"><label for="a1">Check the proof numbers on both persept.ai pages. Remove any without a log.<span class="why">This unblocks outreach.</span></label></li>
-              <li><input type="checkbox" id="a2"><label for="a2">Add the SPF record for persept.ai.<span class="why">Due tomorrow.</span></label></li>
-              <li><input type="checkbox" id="a3"><label for="a3">Review this brief.</label></li>
-            </ul>
-            <p class="more">The other 6 wait in Tasks.</p>
-          </details>
-        </div>
+        <details class="admin" open>
+          <summary>
+            <span class="sum-top"><h2 id="ad">Admin<span class="caret" aria-hidden="true">›</span></h2><span class="chip">30 minute batch</span></span>
+            <span class="label">11 open, 3 most urgent (all due today)</span>
+          </summary>
+          <div class="admin-body">
+            <div class="task"><label>
+              <input type="checkbox" aria-label="DKIM for persept.ai">
+              <span class="txt"><span class="name">DKIM for persept.ai</span>
+              <p>The 16 Dec test showed SPF pass, DKIM signed by Google's default domain (not persept.ai), DMARC fail. Khizr started authentication in Google Admin. Re-test and look for d=persept.ai.</p>
+              <p>Unblocks the first operator emails.</p>
+              <span><span class="chip biz">Grow the business</span></span></span>
+            </label></div>
+            <div class="task"><label>
+              <input type="checkbox" aria-label="Find email addresses for Francesco Taiano and David Sipos">
+              <span class="txt"><span class="name">Find email addresses for Francesco Taiano (Cosmica) and David Sipos (Aurora)</span>
+              <span><span class="chip biz">Grow the business</span></span></span>
+            </label></div>
+            <div class="task"><label>
+              <input type="checkbox" aria-label="Align the GYST Terms with the site">
+              <span class="txt"><span class="name">Align the GYST Terms (7-day free trial) with the site</span>
+              <p>The site says free plan, 3 applications, no card, 12.99 GBP a month. Check Stripe matches.</p>
+              <span><span class="chip gyst">Grow GYST</span></span></span>
+            </label></div>
+            <p class="rest">The other 8 wait in Tasks. Next due: check API spend and start GYST Google verification, both Fri 18 Dec.</p>
+          </div>
+        </details>
       </section>
 
       <section aria-labelledby="wk">
-        <h2 id="wk">This week <small>Wed 16 to Fri 18 Dec</small></h2>
-        <div class="card">
-          <div class="day">
-            <h3>Wed 16</h3>
-            <ul>
-              <li>Publish the GYST video <span class="tag t-gyst">GYST</span></li>
-              <li>Admin 20 min: check proof numbers.</li>
-              <li>Percy drafts the first 5 operator messages once the July file arrives <span class="tag t-biz">Business</span> <span class="tag s-prep">Percy to prepare</span></li>
-            </ul>
+        <div class="sec-head">
+          <h2 id="wk">This week</h2>
+          <span class="label">Wed 16 to Fri 18 Dec</span>
+        </div>
+        <div class="proposal">
+          <span class="label">Percy's proposal, not agreed</span>
+          <div class="days">
+            <div class="day now"><span class="mono">Wed 16</span><ul>
+              <li>GYST video (proposed daily)</li>
+              <li>Admin, 20 min: check the proof numbers on both pages</li>
+              <li>Percy drafts the first 5 operator messages once the July file arrives</li></ul></div>
+            <div class="day"><span class="mono">Thu 17</span><ul>
+              <li>Send the first 5 holiday-home operator messages by hand, Percy drafts</li>
+              <li>GYST video</li>
+              <li>Personal slot in the evening</li></ul></div>
+            <div class="day"><span class="mono">Fri 18</span><ul>
+              <li>Send operator messages, batch 2 of 5</li>
+              <li>GYST video</li>
+              <li>Admin batch, 30 min: outreach sending domain, API spend check</li></ul></div>
           </div>
-          <div class="day">
-            <h3>Thu 17</h3>
-            <ul>
-              <li>Send the first 5 holiday-home operator messages by hand, Percy drafts <span class="tag t-biz">Business</span></li>
-              <li>Publish the GYST video <span class="tag t-gyst">GYST</span></li>
-              <li>Personal slot in the evening <span class="tag t-pers">Personal</span></li>
-            </ul>
-          </div>
-          <div class="day">
-            <h3>Fri 18</h3>
-            <ul>
-              <li>Send operator messages, batch 2 of 5 <span class="tag t-biz">Business</span></li>
-              <li>Publish the GYST video <span class="tag t-gyst">GYST</span></li>
-              <li>Admin batch 30 min: outreach sending domain, API spend check.</li>
-            </ul>
-          </div>
-          <p class="label" style="margin-top:16px">Week outcomes</p>
-          <ol class="outcomes small">
-            <li>First outbound goes to real prospects: 10 holiday-home operators contacted. <span class="tag t-biz">Business</span></li>
-            <li>Fix or confirm the "Persept runs on Persept" numbers before outreach points prospects there.</li>
-            <li>GYST has a video out each day and one price everywhere. <span class="tag t-gyst">GYST and brand</span></li>
+          <p class="label outs-h">Week outcomes</p>
+          <ol class="outs" style="margin-top:8px">
+            <li>First outbound goes to real prospects: 10 holiday-home operators contacted.</li>
+            <li>Fix or confirm the "Persept runs on Persept" numbers on both pages before outreach points prospects there.</li>
+            <li>GYST has a video out each day and one price everywhere.</li>
           </ol>
         </div>
       </section>
 
-      <section aria-labelledby="wo">
-        <div class="card quiet">
+      <section class="wo" aria-labelledby="wo">
+        <div class="sec-head">
           <h2 id="wo">Waiting on others</h2>
-          <p class="small">Chris replies.</p>
-          <p class="small">Cove Rotana trip date.</p>
-          <p class="label" style="margin-top:14px">Needs from you</p>
-          <p class="small">The operator research file and openers from July, and which channel to send on.</p>
+          <span class="label">Not today's work</span>
         </div>
+        <ul class="list">
+          <li><span><b>Chris (Pied-a-Terre):</b> waiting for his reply. After that, Khizr decides on a December build with payment deferred until live, and confirms the agreement and price hold in writing.</span></li>
+          <li><span><b>Cove Rotana:</b> trip delayed, no date.</span></li>
+        </ul>
       </section>
 
       <section aria-labelledby="gl">
-        <h2 id="gl">Goals <small>Business outranks personal</small></h2>
-        <div class="goals">
-          <span class="tag t-biz">Grow the business</span>
-          <span class="tag t-gyst">Grow GYST</span>
-          <span class="tag t-pers">Build the personal brand</span>
+        <div class="sec-head">
+          <h2 id="gl" style="font-size:1rem">Goals</h2>
         </div>
+        <div class="goals">
+          <span class="chip biz">Grow the business</span>
+          <span class="chip gyst">Grow GYST</span>
+          <span class="chip personal">Build the personal brand</span>
+        </div>
+        <p class="note">Business outranks personal.</p>
       </section>
-    </aside>
+    </div>
   </div>
 </main>
 
-<footer>Mock-up. Sample content from the 16 Dec brief and week plan.</footer>
+<footer>
+  <div class="wrap"><p class="mono">Mock-up. Sample content from the task list and week plan, 16 Dec.</p></div>
+</footer>
 
 <script>
 (function(){
-  var cb=document.getElementById('m1-check'),card=document.getElementById('m1');
-  cb.addEventListener('change',function(){card.classList.toggle('is-done',cb.checked)});
-  var s=document.getElementById('s1');
-  s.addEventListener('click',function(e){
-    var b=e.target.closest('button[data-act]');
-    if(!b)return;
-    var a=b.getAttribute('data-act');
-    s.classList.remove('accepted','snoozed');
-    s.classList.add(a);
-    s.querySelector('.state').textContent=a==='accepted'?'Accepted. Percy will draft once you pick the channel.':'Not now. Parked for later.';
+  var card=document.getElementById('nm1'),btn=document.getElementById('doneBtn'),st=document.getElementById('doneStatus');
+  btn.addEventListener('click',function(){
+    var d=card.classList.toggle('done');
+    btn.textContent=d?'Undo':'Mark done';
+    btn.setAttribute('aria-pressed',d);
+    st.textContent=d?'Marked done for today.':'';
   });
+  var sug=document.getElementById('sug'),ss=document.getElementById('sugStatus');
+  var acc=document.getElementById('accBtn'),now=document.getElementById('nowBtn');
+  function set(cls,msg){
+    sug.classList.remove('accepted','snoozed');
+    if(cls)sug.classList.add(cls);
+    ss.textContent=msg;
+  }
+  acc.addEventListener('click',function(){set('accepted','Accepted. It is now agreed work. It still needs DKIM and the two addresses.');});
+  now.addEventListener('click',function(){set('snoozed','Not now. Left out of today.');});
 })();
 </script>
 </body>
