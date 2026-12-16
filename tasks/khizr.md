@@ -24,3 +24,4 @@ Format: - [ ] YYYY-MM-DD · task · goal it serves
 - [ ] 2026-12-23 · move Hermes web app behind Tailscale, close ports 80 and 443, switch SSH to key · Percy build
 - [ ] 2026-12-23 · set up separate outreach sending domain with SPF, DKIM, DMARC (needs a couple of weeks warm-up before phase 3) · Percy build
 - [ ] 2026-12-17 · add the SPF record for persept.ai before the first outreach email goes out (date is Percy's suggestion) · Grow the business
+- [ ] 2026-12-17 · add the DKIM record for persept.ai before the first outreach email goes out (date is Percy's suggestion) · Grow the business
