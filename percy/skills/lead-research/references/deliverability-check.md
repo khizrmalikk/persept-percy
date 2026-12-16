@@ -21,6 +21,7 @@ Khizr sends a test from khizr@persept.ai to a personal Gmail, opens Show origina
 - List the connector's tools with tool_search and read manage_connections status. Do not run a tool just to learn what it does.
 - Per-tool switching is done by Khizr in the connector settings, not through manage_connections. After he says it is done, confirm that disabledTools lists both send tools (SEND_EMAIL and SEND_DRAFT).
 - Never run a send tool on your own. Only a draft tool (CREATE_EMAIL_DRAFT) may put a message in his Drafts folder, and only when he asks, once both send tools show as disabled.
+- Putting drafts in his Drafts folder (when he asks): call GET_PROFILE first and confirm the address is the persept.ai mailbox, because the connector label is not the address. Then one CREATE_EMAIL_DRAFT per email with the subject and body copied literally from the outreach file (do not regex-split the file, subjects get mangled). Leave the recipient empty when no address has been found, and never guess one. Set include_signature to false when the body already has its own sign-off, or it prints twice. Add a diary line, and remind him that sending still waits for the DKIM pass.
 - If he asks for a send test, make one call to his own address and report the exact error code and message. A failure is not proof of the cause. Say what the error does and does not show, and ask him to check his inbox, Sent and spam, because there is no tool to read the inbox.
 
 ## Order
