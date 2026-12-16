@@ -16,7 +16,7 @@ Format: - [ ] YYYY-MM-DD · task · goal it serves
 
 ## Admin
 - [x] 2026-12-15 · set up Percy phase 1
-- [ ] 2026-12-16 · review the morning brief
+- [x] 2026-12-16 · review the morning brief
 - [ ] 2026-12-16 · phase 2: identity file, workspace to private GitHub repo, morning brief and end-of-day jobs, Claude Code on VPS · Percy build
 - [ ] 2026-12-16 · update house style in Percy's identity (runbook 60 still has the old lowercase style) · Percy build
 - [ ] 2026-12-18 · check API spend (day 3) · Percy build
