@@ -24,4 +24,4 @@ Format: - [ ] YYYY-MM-DD · task · goal it serves
 - [ ] 2026-12-23 · move Hermes web app behind Tailscale, close ports 80 and 443, switch SSH to key · Percy build
 - [ ] 2026-12-23 · set up separate outreach sending domain with SPF, DKIM, DMARC (needs a couple of weeks warm-up before phase 3) · Percy build
 - [x] 2026-12-15 · add the SPF record for persept.ai before the first outreach email goes out (date is Percy's suggestion) · Grow the business
-- [ ] 2026-12-15 · DKIM for persept.ai: record already in DNS (selector google). Turn on signing in Google Admin, then send a test email and confirm DKIM pass before the first outreach email goes out · Grow the business
+- [ ] 2026-12-15 · DKIM for persept.ai: record already in DNS (selector google). Test 2026-12-16: SPF pass, DKIM signed by Google's default domain (gappssmtp.com), not persept.ai, DMARC fail. Start authentication in Google Admin, then re-test and look for d=persept.ai before the first outreach email goes out · Grow the business
