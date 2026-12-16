@@ -22,7 +22,8 @@ Decisions, and things blocked on someone else.
 - [x] 2026-12-16 · review the morning brief
 - [x] 2026-12-15 · add the SPF record for persept.ai · Grow the business
 - [ ] 2026-12-16 · DKIM for persept.ai: test on 16 Dec showed SPF pass, DKIM signed by Google's default domain (not persept.ai), DMARC fail. Khizr started authentication in Google Admin on 16 Dec. Re-test and look for d=persept.ai. Unblocks the first operator emails · Grow the business
-- [ ] 2026-12-16 · align GYST Terms (7-day free trial) with the site (free plan, 3 applications, no card, 12.99 GBP/month), and check Stripe matches · Grow GYST
+- [ ] 2026-12-16 · fix stale 7-day trial copy in GYST onboarding (branch percy/onboarding-trial-copy pushed 16 Dec, commit 07edcc6; Khizr to open the PR, review and merge) · Grow GYST
+- [ ] 2026-12-16 · align GYST Terms (7-day free trial) with the site (free plan, 3 applications, no card, 12.99 GBP/month), and check Stripe matches. Other stale trial copy found in repo: welcome email and trial-ending email (src/lib/email.ts), privacy page, job-search results-list.tsx ("Start your free trial to search"), subscription-manager.tsx · Grow GYST
 - [ ] 2026-12-16 · find email addresses for Francesco Taiano (Cosmica) and David Sipos (Aurora) · Grow the business
 - [ ] 2026-12-16 · phase 2: identity file, workspace to private GitHub repo, morning brief and end-of-day jobs, Claude Code on VPS · Percy build
 - [ ] 2026-12-16 · update house style in Percy's identity (runbook 60 still has the old lowercase style) · Percy build
