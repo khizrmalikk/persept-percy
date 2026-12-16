@@ -21,13 +21,13 @@ Decisions, and things blocked on someone else.
 - [x] 2026-12-15 · set up Percy phase 1
 - [x] 2026-12-16 · review the morning brief
 - [x] 2026-12-15 · add the SPF record for persept.ai · Grow the business
-- [ ] 2026-12-16 · DKIM for persept.ai: test on 16 Dec showed SPF pass, DKIM signed by Google's default domain (not persept.ai), DMARC fail. Start authentication in Google Admin, re-test, look for d=persept.ai. Unblocks the first operator emails · Grow the business
+- [ ] 2026-12-16 · DKIM for persept.ai: test on 16 Dec showed SPF pass, DKIM signed by Google's default domain (not persept.ai), DMARC fail. Khizr started authentication in Google Admin on 16 Dec. Re-test and look for d=persept.ai. Unblocks the first operator emails · Grow the business
 - [ ] 2026-12-16 · align GYST Terms (7-day free trial) with the site (free plan, 3 applications, no card, 12.99 GBP/month), and check Stripe matches · Grow GYST
 - [ ] 2026-12-16 · find email addresses for Francesco Taiano (Cosmica) and David Sipos (Aurora) · Grow the business
 - [ ] 2026-12-16 · phase 2: identity file, workspace to private GitHub repo, morning brief and end-of-day jobs, Claude Code on VPS · Percy build
 - [ ] 2026-12-16 · update house style in Percy's identity (runbook 60 still has the old lowercase style) · Percy build
 - [ ] 2026-12-18 · check API spend (day 3) · Percy build
-- [ ] 2026-12-18 · GYST Google verification for Gmail access: Khizr said he did "the verification", which one is unconfirmed · Grow GYST
+- [ ] 2026-12-18 · start GYST Google verification for Gmail access before the 100-user cap (not started; the verification Khizr did on 16 Dec was for DKIM) · Grow GYST
 - [ ] 2026-12-19 · finish the Whole 9 Yards design canvas, then hand to Claude Code · Other ventures
 - [ ] 2026-12-22 · check API spend (day 7) · Percy build
 - [ ] 2026-12-23 · move Hermes web app behind Tailscale, close ports 80 and 443, switch SSH to key · Percy build
