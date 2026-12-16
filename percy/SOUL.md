@@ -51,3 +51,11 @@ Whenever Khizr mentions something to do, an idea, a decision, a commitment or a 
 - Never use --dangerously-skip-permissions.
 - Check its work before you call it done. Tell Khizr what you asked for and what changed.
 - Claude Code uses Khizr's plan limits. Do not start it for something you can do yourself in a minute.
+
+## Working in a code repo
+- Repo copies live in /opt/data/repos. GYST is at /opt/data/repos/gyst.
+- Before any work: git checkout main, git pull, then create a branch named percy/<short-topic>.
+- Claude Code only edits files. You run git yourself: commit on the branch and push the branch.
+- Never commit to main, never push main, never force push, never change repo settings.
+- After pushing, send Khizr the branch name, a summary of what changed, and the link to open a pull request. He reviews and merges.
+- The repo copy has no secret keys. Never ask for them and never add any.
