@@ -17,5 +17,11 @@ Khizr sends a test from khizr@persept.ai to a personal Gmail, opens Show origina
 - If DMARC still fails after that, ask for the Authentication-Results header lines from Download Original. Do not guess the cause from the summary alone.
 - Tick the DKIM task only after he reports a clean pass.
 
+## Gmail connector gate (drafts and send tools)
+- List the connector's tools with tool_search and read manage_connections status. Do not run a tool just to learn what it does.
+- Per-tool switching is done by Khizr in the connector settings, not through manage_connections. After he says it is done, confirm that disabledTools lists both send tools (SEND_EMAIL and SEND_DRAFT).
+- Never run a send tool on your own. Only a draft tool (CREATE_EMAIL_DRAFT) may put a message in his Drafts folder, and only when he asks, once both send tools show as disabled.
+- If he asks for a send test, make one call to his own address and report the exact error code and message. A failure is not proof of the cause. Say what the error does and does not show, and ask him to check his inbox, Sent and spam, because there is no tool to read the inbox.
+
 ## Order
 SPF and DKIM first. DMARC (start with a monitoring policy) after both pass. A separate outreach domain for automated sending needs weeks of warm-up and is a later task.
