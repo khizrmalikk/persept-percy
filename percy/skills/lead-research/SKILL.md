@@ -12,4 +12,5 @@ All paths are under /opt/data/workspace. Output goes to outreach/<topic>-<YYYY-M
 6. Do not draft openers until Khizr names the channel (LinkedIn, email, WhatsApp) because length and tone depend on it. The separate outreach sending domain needs weeks of warm-up, so assume he sends by hand from his own accounts until he says otherwise.
 7. When drafting, follow the house style: correct grammar, normal capitalisation, no em dashes, short sentences, one idea each. No price in a cold message. Say the owner keeps the final say. Work alongside tools like Hostaway, never instead of them. No "the only", "the first" or "fully autonomous", and no number without a log.
 8. Check UAE rules before any call plan: 09:00 to 18:00 only, Do Not Call register, company numbers.
+8a. Opener structure and the checks to give Khizr with a draft are in references/email-openers.md. Before he sends any email from persept.ai, run the gate in references/deliverability-check.md and tell him to hold sending until it passes.
 9. Add a diary line, git commit with a one-line message, never push. Reply with the best 3, the gaps, and the one question you need.
