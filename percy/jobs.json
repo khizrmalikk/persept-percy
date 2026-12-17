@@ -52,7 +52,7 @@
   },
   {
     "deliver": "telegram",
-    "enabled": true,
+    "enabled": false,
     "model": null,
     "name": "remind-gyst-pricing-page",
     "provider": null,
@@ -63,7 +63,7 @@
     },
     "schedule_display": "once at 2026-12-17 09:00",
     "skills": [],
-    "state": "scheduled",
+    "state": "completed",
     "timezone": "Asia/Dubai"
   }
 ]
