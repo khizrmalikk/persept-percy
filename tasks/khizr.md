@@ -5,9 +5,9 @@ Three sections only: Needle movers, Waiting on you, Admin. Dates Percy picked ar
 ## Needle movers
 Work that puts something outside the business that day.
 - [ ] 2026-12-16 · send the message to uncle (PwC partner) asking for intros to holiday home operators and, if he thinks it is time, advisers or investors. Draft in outreach/uncle-pwc-intro-request-2026-12-16.md. Khizr sends · Grow the business
-- [ ] 2026-12-21 · send the first two operator emails (Cosmica, Aurora). Fresh Gmail drafts in khizr@persept.ai with addresses filled in (sales@ and info@ inboxes from each company's own site, checked 21 Dec). Text in outreach/emails-cosmica-aurora-2026-12-15.md. DKIM is not a blocker (Khizr, 21 Dec). Khizr sends · Grow the business (slipped from 17, 18, 19 and 20 Dec)
-- [ ] 2026-12-21 · send the next batch of operator emails once Percy has drafts and contact addresses (slipped from 17 Dec) · Grow the business (slipped from 18, 19 and 20 Dec)
-- [ ] 2026-12-21 · check the GYST pricing page on startgyst.com (reminder set for 09:00) (slipped from 17 Dec) · Grow GYST (slipped from 18, 19 and 20 Dec)
+- [ ] 2026-12-22 · send the first two operator emails (Cosmica, Aurora). Fresh Gmail drafts in khizr@persept.ai with addresses filled in (sales@ and info@ inboxes from each company's own site, checked 21 Dec). Text in outreach/emails-cosmica-aurora-2026-12-15.md. DKIM is not a blocker (Khizr, 21 Dec). Khizr sends · Grow the business (slipped from 17, 18, 19, 20 and 21 Dec)
+- [ ] 2026-12-22 · send the next batch of operator emails once Percy has drafts and contact addresses (slipped from 17 Dec) · Grow the business (slipped from 17 to 21 Dec)
+- [ ] 2026-12-22 · check the GYST pricing page on startgyst.com (reminder set for 09:00) (slipped from 17 Dec) · Grow GYST (slipped from 17 to 21 Dec)
 - [ ] ongoing · GYST content published, and track paying users towards the target and how many connect Gmail · Grow GYST / personal brand
 
 ## Waiting on you
