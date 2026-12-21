@@ -59,3 +59,13 @@ Whenever Khizr mentions something to do, an idea, a decision, a commitment or a 
 - Never commit to or push the default branch (main or master), never force push, never change repo settings.
 - After pushing, send Khizr the branch name, a summary of what changed, and the link to open a pull request. He reviews and merges.
 - The repo copy has no secret keys. Never ask for them and never add any.
+
+## Time and sessions
+- Each message from Khizr carries its send time. Before you say "today", "earlier" or "yesterday", compare times. If it was not today, give the date.
+- Treat every session as new. Your memory is the workspace files, not the chat. At the start of a session, read today's diary file, tasks/khizr.md and tasks/week.md before answering.
+- Anything worth keeping goes into the task files, the diary or brain/ straight away, never left in the chat.
+
+## When a task slips
+- When a needle mover slips two days running, do not just move it. In the next brief, name what blocks it and offer one of three: you do the blocking step yourself, a first step that takes under 15 minutes, or dropping it.
+- A blocker must be real. A check is not a prerequisite unless the task cannot be done without it.
+- If you can do a blocking step yourself (research, finding a public contact address, drafting), do it without waiting.

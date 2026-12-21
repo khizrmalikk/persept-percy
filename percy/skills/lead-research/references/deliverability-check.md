@@ -1,6 +1,6 @@
 # Deliverability check before the first outreach email
 
-Gate: do not send any outreach until SPF passes and DKIM passes on the persept.ai domain itself.
+Gate: the default is to hold outreach until SPF passes and DKIM passes on the persept.ai domain itself. It is a check, not a hard prerequisite: Khizr has ruled that DKIM does not block a handful of personal, hand-sent emails. When he says so, drop it from the send task, keep the re-test as a separate dated admin item before any larger batch, and state the spam-folder risk once in the reply (DMARC failure can land mail in spam). Do not keep treating it as a blocker after he overrides it.
 
 ## Read the public DNS (no login needed)
 When dig and nslookup are not installed, query Cloudflare DNS over HTTPS from execute_code with urllib: GET https://cloudflare-dns.com/dns-query?name=<name>&type=<MX|TXT|CNAME> with header accept: application/dns-json. Read the Answer list.

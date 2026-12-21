@@ -8,8 +8,9 @@ All paths are under /opt/data/workspace. Percy prepares, Khizr sends. Never send
 1. Source the text from the workspace file (for example outreach/*.md). Read its status line and open blockers (missing recipient, DKIM or SPF not passing) so you can repeat them in the reply.
 2. Call GET_PROFILE first. The connector label does not show the address, so confirm the mailbox is khizr@persept.ai before writing anything.
 3. Call CREATE_EMAIL_DRAFT once per email with the subject and body pasted as literal strings. Do not split the markdown with a regex first: a greedy pattern put the whole body into the subject. Keep the file's own sign-off and set `include_signature` to false so it does not appear twice.
-4. Leave the recipient empty when no address is on file. Do not infer one from a company site pattern. Tell Khizr the drafts have no recipient.
-5. The send tools are disabled on this connector. Drafts are the end of the job. Remind him of any pre-send blocker (for example re-test DKIM for d=persept.ai before sending from persept.ai).
+4. Leave the recipient empty when no address is on file. Do not infer one from a company site pattern. Tell Khizr the drafts have no recipient. If you are asked to find the address yourself, see step 8b in lead-research (raw HTML, own-site addresses only), then pass it as `recipient_email`.
+4a. When he asks for fresh drafts, create new ones and leave the old drafts alone: DELETE_DRAFT is permanent and needs his explicit confirmation. Tell him the old no-recipient drafts still exist so he does not send the wrong one, and offer to delete them. Update the outreach file's status line to say the new drafts have recipients.
+5. The send tools are disabled on this connector. Drafts are the end of the job. Remind him of any pre-send blocker that he has not overridden. If he has ruled DKIM is not a blocker, do not repeat it as one; mention only that mail may land in spam and to check Sent and bounces.
 6. Add a diary line with the subjects and the account. Do not write addresses or body text into the diary.
 
 ## Reminders (cronjob_manage)
