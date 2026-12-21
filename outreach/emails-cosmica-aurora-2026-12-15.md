@@ -1,5 +1,5 @@
 # First two operator emails (draft, 2026-12-15)
-Status: DRAFT. Not sent. Khizr sends by hand from khizr@persept.ai.
+Status: SENT by Khizr on 2026-12-21 at 19:27 Dubai time, from khizr@persept.ai. Confirmed in Gmail Sent. No reply yet.
 Update 2026-12-21: fresh Gmail drafts created with recipients filled in. Addresses are the public inboxes on each company's own site (Cosmica sales@, Aurora info@), not personal addresses. DKIM is not a blocker (Khizr's call, 21 Dec).
 Facts used, all from each company's own site read on 2026-12-15: see outreach/holiday-home-operators-2026-12-15.md.
 No price, no client names, no numbers about Persept.
