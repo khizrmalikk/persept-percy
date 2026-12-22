@@ -21,3 +21,13 @@ Status: draft research by Percy from each company's own website, read on 2026-12
 - Found but not listed (too large): Deluxe Homes (240+ staff), Vacationer Dubai (320 listings), Frank Porter.
 - Directories to widen the list if needed: realestateclubdubai.com, dubai-hh.com (filter by unit count).
 - Rules: no price in a cold message. Say the owner keeps the final say. Work alongside Hostaway. No claims without a log.
+
+## Public contact routes (checked 2026-12-22)
+Found by curl on each company's own home, contact, about pages. All are shared inboxes. No personal addresses are public.
+- Chalet Holiday Homes: care@chalethomes.ae (also careers@). No named person.
+- Luxury Space Vacation Homes: info@dubai-luxuryspace.com. Founder on site: Cesur Boz.
+- Monty Holiday Home: info@montyholidayhome.com (also marketing@). No named person.
+- Medini Homes: admin@medini-homes.com. Founder on site: Hillal Medini.
+- Gardenia Holiday Homes: inquiries@gardeniaholidays.com.
+- Not checked: VayK.
+Suggested next 3: Chalet, Luxury Space, Monty. Drafts not written yet.
