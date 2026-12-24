@@ -4,9 +4,9 @@ Three sections only: Needle movers, Waiting on you, Admin. Dates Percy picked ar
 
 ## Needle movers
 Work that puts something outside the business that day.
-- [ ] 2026-12-24 · send the message to uncle (PwC partner) asking for intros to holiday home operators and, if he thinks it is time, advisers or investors. Draft in outreach/uncle-pwc-intro-request-2026-12-16.md. Khizr sends · Grow the business (slipped since 16 Dec, now 8 days, 5 minutes, no real blocker. Next brief: Percy offers a 2-minute version, or drop it)
+- [ ] 2026-12-25 · send the message to uncle (PwC partner) asking for intros to holiday home operators and, if he thinks it is time, advisers or investors. Draft in outreach/uncle-pwc-intro-request-2026-12-16.md. Khizr sends · Grow the business (slipped since 16 Dec, now 9 days, 5 minutes, no real blocker. Offered a 2-minute version or drop it in the 24 Dec brief, no reply)
 - [x] 2026-12-21 · send the first two operator emails (Cosmica, Aurora). Fresh Gmail drafts in khizr@persept.ai with addresses filled in (sales@ and info@ inboxes from each company's own site, checked 21 Dec). Text in outreach/emails-cosmica-aurora-2026-12-15.md. DKIM is not a blocker (Khizr, 21 Dec). Sent by Khizr at 19:27 Dubai time on 21 Dec, confirmed in Gmail Sent · Grow the business (slipped from 17, 18, 19 and 20 Dec)
-- [ ] 2026-12-24 · send the next batch of 3 operator emails. Drafts READY in outreach/emails-chalet-luxuryspace-monty-2026-12-23.md (written 23 Dec, addresses are public inboxes). Khizr reads, picks and sends · Grow the business (slipped from 17 to 23 Dec)
+- [ ] 2026-12-25 · send the next batch of 3 operator emails. Drafts READY in outreach/emails-chalet-luxuryspace-monty-2026-12-23.md (written 23 Dec, addresses are public inboxes). Khizr reads, picks and sends · Grow the business (slipped from 17 to 23 Dec)
 - [ ] 2026-12-25 · check the GYST pricing page on startgyst.com (slipped from 17 to 23 Dec) · Grow GYST
 - [ ] ongoing · GYST content published, and track paying users towards the target and how many connect Gmail · Grow GYST / personal brand
 
@@ -24,9 +24,9 @@ Decisions, and things blocked on someone else.
 - [x] 2026-12-15 · set up Percy phase 1
 - [x] 2026-12-16 · review the morning brief
 - [x] 2026-12-15 · add the SPF record for persept.ai · Grow the business
-- [ ] 2026-12-24 · DKIM for persept.ai: re-test and look for d=persept.ai. NOT a blocker for the first two emails (Khizr, 21 Dec). Do it before the Wed 23 Dec batch of 3 · Grow the business
+- [ ] 2026-12-25 · DKIM for persept.ai: re-test and look for d=persept.ai. NOT a blocker for the first two emails (Khizr, 21 Dec). Not a blocker for the batch of 3 unless Khizr says so · Grow the business
 - [x] 2026-12-16 · fix stale 7-day trial copy in GYST onboarding (merged as PR #68) · Grow GYST
 - [x] 2026-12-21 · find email addresses for Francesco Taiano (Cosmica) and David Sipos (Aurora). Found sales@ (Cosmica) and info@ (Aurora) on their own sites; no personal addresses public. Drafts created · Grow the business
 - [ ] 2026-12-25 · check API spend (day 7) · Percy build
-- [ ] 2026-12-24 · move Hermes web app behind Tailscale, close ports 80 and 443, switch SSH to key · Percy build
-- [ ] 2026-12-24 · set up separate outreach sending domain with DMARC (warm-up lead time before phase 3) · Percy build
+- [ ] 2026-12-25 · move Hermes web app behind Tailscale, close ports 80 and 443, switch SSH to key · Percy build
+- [ ] 2026-12-25 · set up separate outreach sending domain with DMARC (warm-up lead time before phase 3) · Percy build
