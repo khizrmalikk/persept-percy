@@ -4,9 +4,9 @@ Three sections only: Needle movers, Waiting on you, Admin. Dates Percy picked ar
 
 ## Needle movers
 Work that puts something outside the business that day.
-- [ ] 2026-12-26 · send the message to uncle (PwC partner) asking for intros to holiday home operators and, if he thinks it is time, advisers or investors. Draft in outreach/uncle-pwc-intro-request-2026-12-16.md. Khizr sends · Grow the business (slipped since 16 Dec, now 10 days, 5 minutes, no real blocker. Offered a 2-minute version or drop it on 24 and 25 Dec, no reply)
+- [ ] 2026-12-27 · send the message to uncle (PwC partner) asking for intros to holiday home operators and, if he thinks it is time, advisers or investors. Draft in outreach/uncle-pwc-intro-request-2026-12-16.md. Khizr sends · Grow the business (slipped since 16 Dec, now 11 days, 5 minutes, no real blocker. Offered a 2-minute version or drop it on 24, 25 and 26 Dec, no reply)
 - [x] 2026-12-21 · send the first two operator emails (Cosmica, Aurora). Fresh Gmail drafts in khizr@persept.ai with addresses filled in (sales@ and info@ inboxes from each company's own site, checked 21 Dec). Text in outreach/emails-cosmica-aurora-2026-12-15.md. DKIM is not a blocker (Khizr, 21 Dec). Sent by Khizr at 19:27 Dubai time on 21 Dec, confirmed in Gmail Sent · Grow the business (slipped from 17, 18, 19 and 20 Dec)
-- [ ] 2026-12-26 · send the next batch of 3 operator emails. Drafts READY in outreach/emails-chalet-luxuryspace-monty-2026-12-23.md (written 23 Dec, addresses are public inboxes). Khizr reads, picks and sends · Grow the business (slipped from 17 to 25 Dec)
+- [ ] 2026-12-27 · send the next batch of 3 operator emails. Drafts READY in outreach/emails-chalet-luxuryspace-monty-2026-12-23.md (written 23 Dec, addresses are public inboxes). Khizr reads, picks and sends · Grow the business (slipped from 17 to 26 Dec)
 - [ ] 2026-12-28 · check the GYST pricing page on startgyst.com (slipped from 17 to 23 Dec) · Grow GYST
 - [ ] ongoing · GYST content published, and track paying users towards the target and how many connect Gmail · Grow GYST / personal brand
 
